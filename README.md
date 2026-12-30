@@ -63,7 +63,7 @@ python app.py
 ![901 判斷為錯誤](images/901_wrong.png)
 
 ### 示範影片
-[PyJudger 示範影片](請換成你的影片連結)
+[PyJudger 示範影片](https://youtu.be/2Fm9Y8Tf--c)
 
 ## 檔案說明
 
